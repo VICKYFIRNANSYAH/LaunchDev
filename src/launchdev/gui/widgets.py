@@ -44,7 +44,7 @@ def make_toast(message: str, *, long: bool = False) -> Adw.Toast:
 
 
 class StatTile(Gtk.Box):
-    """Big number with a caption, like the summary tiles in Docker Desktop."""
+    """Big number with a caption (summary tile)."""
 
     def __init__(self, icon: str, caption: str) -> None:
         super().__init__(spacing=12)

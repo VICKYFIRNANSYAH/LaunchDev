@@ -1,6 +1,6 @@
 # LaunchDev
 
-A [Laragon](https://laragon.org)-style local development stack for Ubuntu/Linux. One click (or one command)
+A local development stack manager for Ubuntu/Linux. One click (or one command)
 starts **MySQL 8**, a **PHP 8.3 + nginx** web server and **phpMyAdmin** through Docker Compose.
 Everything binds to `127.0.0.1` only. MIT licensed.
 
@@ -59,7 +59,7 @@ Add `--json` to any command for machine-readable output. Exit codes:
 
 ### GUI
 
-A Docker-Desktop-style window with a collapsible sidebar (it folds away on narrow windows):
+A native GTK4/libadwaita window with a collapsible sidebar (it folds away on narrow windows):
 
 | Page | What it does |
 |------|--------------|

@@ -82,7 +82,7 @@ class LaunchDevApp(Adw.Application):
             website="https://github.com/VICKYFIRNANSYAH/LaunchDev",
             issue_url="https://github.com/VICKYFIRNANSYAH/LaunchDev/issues",
             comments=(
-                "A Laragon-style local dev stack for Linux:\n"
+                "A local dev stack manager for Linux:\n"
                 "MySQL, PHP web server and phpMyAdmin via Docker Compose."
             ),
             copyright="© 2026 VICKYFIRNANSYAH",

@@ -7,6 +7,6 @@ Exec=launchdev-gui
 Icon=io.github.vickyfirnansyah.LaunchDev
 Terminal=false
 Categories=Development;
-Keywords=mysql;php;docker;laragon;nginx;phpmyadmin;
+Keywords=mysql;php;docker;nginx;phpmyadmin;
 StartupNotify=true
 StartupWMClass=io.github.vickyfirnansyah.LaunchDev

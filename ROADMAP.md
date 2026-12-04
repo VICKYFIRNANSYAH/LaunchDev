@@ -1,6 +1,6 @@
 # LaunchDev — Roadmap
 
-Alternatif Laragon untuk Ubuntu/Linux: satu aplikasi, tombol **Start** menyalakan MySQL, web server, dan phpMyAdmin.
+Pengelola stack dev lokal untuk Ubuntu/Linux: satu aplikasi, tombol **Start** menyalakan MySQL, web server, dan phpMyAdmin.
 
 ## Keputusan awal (bisa diubah)
 - **Backend:** Docker Compose. Stack sudah ada di `/opt/stacks/`
@@ -19,7 +19,7 @@ Alternatif Laragon untuk Ubuntu/Linux: satu aplikasi, tombol **Start** menyalaka
 
 ## Status v0.1 (selesai)
 Paket `src/launchdev`: `core` (definisi service TOML, runner Docker, manager), CLI `launchdev`, GUI GTK4/libadwaita
-(`launchdev-gui`) bergaya Docker Desktop (sidebar: Services, Projects, Containers, Images, Volumes, Logs, Tools, Settings), logo, tes pytest + ruff. Dokumentasi di `README.md`.
+(`launchdev-gui`) dengan sidebar (Services, Projects, Containers, Images, Volumes, Logs, Tools, Settings), logo, tes pytest + ruff. Dokumentasi di `README.md`.
 
 ## Cara mulai sesi berikutnya
 Baca `CLAUDE.md`, lalu kerjakan **v0.1**. Lanjut ke **v0.2**; logika baru taruh di `launchdev/core`, UI tipis di atasnya.

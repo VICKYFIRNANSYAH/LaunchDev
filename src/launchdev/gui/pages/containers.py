@@ -1,4 +1,4 @@
-"""All Docker containers (like Docker Desktop's Containers tab) with safe actions."""
+"""All Docker containers with safe actions."""
 
 from __future__ import annotations
 

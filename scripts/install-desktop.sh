@@ -11,5 +11,5 @@ mkdir -p "$DATA/applications" "$DATA/icons/hicolor/scalable/apps"
 cp "$ROOT/src/launchdev/data/icons/hicolor/scalable/apps/$APP_ID.svg" "$DATA/icons/hicolor/scalable/apps/"
 sed "s|^Exec=.*|Exec=$EXEC|" "$ROOT/data/$APP_ID.desktop" > "$DATA/applications/$APP_ID.desktop"
 command -v update-desktop-database >/dev/null && update-desktop-database "$DATA/applications" || true
-command -v gtk-update-icon-cache >/dev/null && gtk-update-icon-cache -q "$DATA/icons/hicolor" || true
+command -v gtk-update-icon-cache >/dev/null && gtk-update-icon-cache -q -f --ignore-theme-index "$DATA/icons/hicolor" || true
 echo "Installed. Look for LaunchDev in your application menu."

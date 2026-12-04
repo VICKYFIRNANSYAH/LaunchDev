@@ -1,6 +1,6 @@
 # LaunchDev
 
-Aplikasi desktop ala Laragon untuk Ubuntu (opensource, MIT). Repo: github.com/VICKYFIRNANSYAH/LaunchDev. Status: v0.1 selesai (core + CLI + GUI GTK4/Adw). Lihat README.md.
+Aplikasi desktop pengelola stack dev lokal untuk Ubuntu (opensource, MIT). Repo: github.com/VICKYFIRNANSYAH/LaunchDev. Status: v0.1 selesai (core + CLI + GUI GTK4/Adw). Lihat README.md.
 
 ## Konteks mesin pemilik
 - Ubuntu 24.04, dual-boot Windows (RTC local, jangan diubah). Bash dengan alias dev (`dev start|stop|status`).
