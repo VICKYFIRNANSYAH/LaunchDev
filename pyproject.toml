@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "launchdev"
+version = "0.1.0"
+description = "A Laragon-style local dev stack manager for Linux (MySQL, PHP web server, phpMyAdmin via Docker Compose)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "VICKYFIRNANSYAH" }]
+keywords = ["laragon", "docker", "php", "mysql", "gtk4", "libadwaita"]
+classifiers = [
+    "Environment :: X11 Applications :: GTK",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+]
+# No runtime dependencies on purpose. The GUI needs the system packages
+# python3-gi, gir1.2-gtk-4.0 and gir1.2-adw-1 (see README).
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5"]
+
+[project.scripts]
+launchdev = "launchdev.cli:main"
+launchdev-gui = "launchdev.gui.app:main"
+
+[project.urls]
+Homepage = "https://github.com/VICKYFIRNANSYAH/LaunchDev"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+launchdev = ["services/*.toml", "gui/*.css", "data/icons/hicolor/scalable/apps/*.svg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "RUF"]
+ignore = ["RUF012"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/launchdev/gui/*" = ["E402", "E501", "RUF001", "RUF002", "RUF003"]

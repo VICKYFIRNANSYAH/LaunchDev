@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=LaunchDev
+GenericName=Local Dev Stack
+Comment=Start MySQL, PHP web server and phpMyAdmin with one click
+Exec=launchdev-gui
+Icon=io.github.vickyfirnansyah.LaunchDev
+Terminal=false
+Categories=Development;
+Keywords=mysql;php;docker;laragon;nginx;phpmyadmin;
+StartupNotify=true
+StartupWMClass=io.github.vickyfirnansyah.LaunchDev

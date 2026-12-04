@@ -1,0 +1,17 @@
+name = "mysql"
+title = "MySQL 8"
+description = "MySQL 8.0 database server"
+icon = "drive-harddisk-symbolic"
+order = 10
+# Relative paths resolve against `stacks_dir` (default /opt/stacks).
+compose_file = "database-mysql-phpmyadmin/compose.yaml"
+compose_service = "mysql"
+ports = [3306]
+# Runs inside the container; $MYSQL_ROOT_PASSWORD comes from the compose file there.
+client_command = 'mysql -uroot -p"$MYSQL_ROOT_PASSWORD" ${MYSQL_DATABASE:+"$MYSQL_DATABASE"}'
+client_label = "MySQL client"
+
+[health]
+# Used only if the compose service defines no healthcheck of its own.
+type = "tcp"
+port = 3306

@@ -1,0 +1,12 @@
+name = "web"
+title = "Web (PHP 8.3 + nginx)"
+description = "Serves your projects folder"
+icon = "web-browser-symbolic"
+order = 30
+compose_file = "web-php83-nginx/compose.yaml"
+compose_service = "web"
+ports = [8081]
+url = "http://127.0.0.1:8081"
+
+[health]
+type = "http"

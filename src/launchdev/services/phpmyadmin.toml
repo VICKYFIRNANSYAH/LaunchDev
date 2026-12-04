@@ -1,0 +1,13 @@
+name = "phpmyadmin"
+title = "phpMyAdmin"
+description = "Web UI for MySQL"
+icon = "accessories-text-editor-symbolic"
+order = 20
+compose_file = "database-mysql-phpmyadmin/compose.yaml"
+compose_service = "phpmyadmin"
+ports = [8080]
+url = "http://127.0.0.1:8080"
+depends_on = ["mysql"]
+
+[health]
+type = "http"
